@@ -308,6 +308,7 @@ footer .fm{font-family:var(--mono);letter-spacing:2px;color:var(--ink);font-weig
     </nav>
     <nav class="jump" id="nav-nearby" hidden>
       <a href="#paradise" data-i18n="nav.paradise">Paradise City</a>
+      <a href="#airport" data-i18n="nav.airport">Airport (T1)</a>
       <a href="#around" data-i18n="nav.around">The Neighborhood</a>
       <a href="#contact" data-i18n="nav.contact">Contact</a>
     </nav>
@@ -711,6 +712,48 @@ footer .fm{font-family:var(--mono);letter-spacing:2px;color:var(--ink);font-weig
   </section>
 
   <!-- ─── AROUND THE BUILDING ─── -->
+  <!-- ═══════════ AIRPORT SERVICES (T1, 2026-11-14 클라라 — 공항 안내데스크 안내판 정리) ═══════════ -->
+  <section id="airport">
+    <div class="sec-k" data-i18n="ap.k">At the Airport</div>
+    <div class="sec-h" data-i18n="ap.h">Airport services (T1) 🛫</div>
+    <p class="lead" data-i18n="ap.lead">Everything below is in <b>Incheon Airport Terminal 1</b>, mostly on the <b>3F Departures</b> floor. Look for the big <b>letters A–N above the check-in counters</b> — "behind zone B" means the back side of check-in counter B.</p>
+    <h3 data-i18n="ap.h3a">Luggage, SIM &amp; money</h3>
+    <div class="facts">
+      <div class="f"><div class="ic">🧳</div><div class="bd">
+        <div class="t" data-i18n="ap.lug.t">Luggage storage (ZIMCARRY)</div>
+        <div class="d" data-i18n="ap.lug.d">Behind zone <b>M</b> — <b>open 24 hours</b><br>Behind zone <b>B</b> — 07:00–21:00</div>
+      </div></div>
+      <div class="f"><div class="ic">📱</div><div class="bd">
+        <div class="t" data-i18n="ap.sim.t">SIM cards &amp; mobile phones</div>
+        <div class="d" data-i18n="ap.sim.d">LG U+ · KT — behind zone <b>F</b>, 06:00–22:00<br>SK Telecom · KT — behind zone <b>H</b>, 06:00–22:00 (KT until 14:00)</div>
+      </div></div>
+      <div class="f"><div class="ic">💱</div><div class="bd">
+        <div class="t" data-i18n="ap.fx.t">Currency exchange</div>
+        <div class="d" data-i18n="ap.fx.d"><b>Open 24 hours:</b> Woori Bank (behind zone H) · KB Kookmin Bank (behind zone F)<br>KB Kookmin Bank — behind zone L, 06:00–23:00<br>Hana Bank — behind zone C and next to Exit 11: weekdays 06:00–22:00, weekends 06:30–20:30</div>
+      </div></div>
+      <div class="f"><div class="ic">🧾</div><div class="bd">
+        <div class="t" data-i18n="ap.tax.t">Tax refund</div>
+        <div class="d" data-i18n="ap.tax.d">Behind zones <b>E</b> and <b>J</b>.</div>
+      </div></div>
+      <div class="f"><div class="ic">🛂</div><div class="bd">
+        <div class="t" data-i18n="ap.imm.t">Immigration Service Center</div>
+        <div class="d" data-i18n="ap.imm.d">Behind zone <b>H</b>, 09:00–18:00.</div>
+      </div></div>
+    </div>
+    <h3 data-i18n="ap.h3b">Printing &amp; copying 🖨️</h3>
+    <div class="facts">
+      <div class="f"><div class="ic">🏙️</div><div class="bd">
+        <div class="t" data-i18n="ap.pub.t">Before security (public area)</div>
+        <div class="d" data-i18n="ap.pub.d"><b>K-BOOKS bookstore</b> — 3F, in front of Exit 8 · black &amp; white print ₩300/page (no color, no copying) · 06:30–20:00<br><b>Hollys Coffee</b> — B1 · print ₩300 B&amp;W / ₩500 color (no copying) · 06:00–22:00</div>
+      </div></div>
+      <div class="f"><div class="ic">✈️</div><div class="bd">
+        <div class="t" data-i18n="ap.df.t">After security (duty-free area)</div>
+        <div class="d" data-i18n="ap.df.d"><b>Baskin Robbins</b> — by Gate 24 · print &amp; copy ₩300 B&amp;W / ₩500 color, scan ₩300 · 06:00–21:30<br><b>Liv Farm</b> — across from Gate 30 · B&amp;W print ₩300 (no scan, no copying) · 06:00–23:30</div>
+      </div></div>
+    </div>
+    <div class="note info" data-i18n="ap.note">Hours and services may change depending on each shop and the airport.</div>
+  </section>
+
   <section id="around">
     <div class="sec-k" data-i18n="around.k">Around the Building</div>
     <div class="sec-h" data-i18n="around.h">The neighborhood 🗺️</div>
@@ -754,6 +797,27 @@ footer .fm{font-family:var(--mono);letter-spacing:2px;color:var(--ink);font-weig
   // ── translation dictionary (EN is the in-DOM baseline; KO/JA/ZH here) ──
   var I18N = {
     ja: {
+      "nav.airport": `空港（T1）`,
+      "ap.k": `空港で`,
+      "ap.h": `空港のサービス（T1）🛫`,
+      "ap.lead": `以下はすべて<b>仁川空港 第1ターミナル</b>、主に<b>3階 出発フロア</b>にあります。チェックインカウンターの上の大きな<b>アルファベット（A〜N）</b>が目印です。「Bゾーン裏」はチェックインカウンターBの裏側のことです。`,
+      "ap.h3a": `手荷物・SIM・両替`,
+      "ap.lug.t": `手荷物預かり（ZIMCARRY）`,
+      "ap.lug.d": `<b>M</b>ゾーン裏 — <b>24時間</b><br><b>B</b>ゾーン裏 — 07:00〜21:00`,
+      "ap.sim.t": `SIMカード・携帯電話`,
+      "ap.sim.d": `LG U+・KT — <b>F</b>ゾーン裏、06:00〜22:00<br>SKテレコム・KT — <b>H</b>ゾーン裏、06:00〜22:00（KTは14:00まで）`,
+      "ap.fx.t": `両替`,
+      "ap.fx.d": `<b>24時間：</b>ウリ銀行（Hゾーン裏）・KB国民銀行（Fゾーン裏）<br>KB国民銀行 — Lゾーン裏、06:00〜23:00<br>ハナ銀行 — Cゾーン裏・11番出口横：平日 06:00〜22:00、週末 06:30〜20:30`,
+      "ap.tax.t": `タックスリファンド`,
+      "ap.tax.d": `<b>E</b>ゾーン・<b>J</b>ゾーン裏。`,
+      "ap.imm.t": `出入国サービスセンター`,
+      "ap.imm.d": `<b>H</b>ゾーン裏、09:00〜18:00。`,
+      "ap.h3b": `プリント・コピー 🖨️`,
+      "ap.pub.t": `保安検査前（一般エリア）`,
+      "ap.pub.d": `<b>K-BOOKS 書店</b> — 3階 8番出口前・白黒プリント1枚300ウォン（カラー・コピー不可）・06:30〜20:00<br><b>ホリーズコーヒー</b> — 地下1階・プリント 白黒300ウォン／カラー500ウォン（コピー不可）・06:00〜22:00`,
+      "ap.df.t": `保安検査後（免税エリア）`,
+      "ap.df.d": `<b>サーティワン（Baskin Robbins）</b> — 24番ゲート横・プリント＆コピー 白黒300ウォン／カラー500ウォン、スキャン300ウォン・06:00〜21:30<br><b>Liv Farm</b> — 30番ゲート向かい・白黒プリント300ウォン（スキャン・コピー不可）・06:00〜23:30`,
+      "ap.note": `営業時間・サービスは店舗や空港の事情により変更される場合があります。`,
       "addr.copy": `⧉ コピー`,
       "addr.lbl": `運転手にお見せください`,
       "addr.maps": `Googleマップで開く ↗`,
@@ -937,6 +1001,27 @@ footer .fm{font-family:var(--mono);letter-spacing:2px;color:var(--ink);font-weig
       "wifi.d": `<b>テレビのリモコンがある場所</b>に案内ステッカーが貼ってあります。`,
     },
     zh: {
+      "nav.airport": `机场（T1）`,
+      "ap.k": `在机场`,
+      "ap.h": `机场服务（T1）🛫`,
+      "ap.lead": `以下均位于<b>仁川机场第一航站楼</b>，大多在<b>3楼出发层</b>。请留意值机柜台上方的大<b>字母（A–N）</b>——“B区后方”指的是B值机柜台的背面。`,
+      "ap.h3a": `行李寄存 · SIM卡 · 换钱`,
+      "ap.lug.t": `行李寄存（ZIMCARRY）`,
+      "ap.lug.d": `<b>M</b>区后方 — <b>24小时</b><br><b>B</b>区后方 — 07:00–21:00`,
+      "ap.sim.t": `SIM卡 · 手机`,
+      "ap.sim.d": `LG U+ · KT — <b>F</b>区后方，06:00–22:00<br>SK电讯 · KT — <b>H</b>区后方，06:00–22:00（KT至14:00）`,
+      "ap.fx.t": `货币兑换`,
+      "ap.fx.d": `<b>24小时：</b>友利银行（H区后方）· KB国民银行（F区后方）<br>KB国民银行 — L区后方，06:00–23:00<br>韩亚银行 — C区后方及11号出口旁：工作日 06:00–22:00，周末 06:30–20:30`,
+      "ap.tax.t": `退税`,
+      "ap.tax.d": `<b>E</b>区、<b>J</b>区后方。`,
+      "ap.imm.t": `出入境服务中心`,
+      "ap.imm.d": `<b>H</b>区后方，09:00–18:00。`,
+      "ap.h3b": `打印 · 复印 🖨️`,
+      "ap.pub.t": `安检前（公共区域）`,
+      "ap.pub.d": `<b>K-BOOKS 书店</b> — 3楼8号出口前 · 黑白打印每页₩300（不可彩印、不可复印）· 06:30–20:00<br><b>Hollys Coffee</b> — 地下1楼 · 打印 黑白₩300 / 彩色₩500（不可复印）· 06:00–22:00`,
+      "ap.df.t": `安检后（免税区）`,
+      "ap.df.d": `<b>Baskin Robbins</b> — 24号登机口旁 · 打印及复印 黑白₩300 / 彩色₩500，扫描₩300 · 06:00–21:30<br><b>Liv Farm</b> — 30号登机口对面 · 黑白打印₩300（不可扫描、复印）· 06:00–23:30`,
+      "ap.note": `营业时间及服务可能因店铺或机场情况而变动。`,
       "addr.copy": `⧉ 复制`,
       "addr.lbl": `请给司机看`,
       "addr.maps": `在Google地图中打开 ↗`,
